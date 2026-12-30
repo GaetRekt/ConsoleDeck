@@ -128,7 +128,7 @@ type Words = (fr: string, en: string) => string;
 const PLACES: Record<string, [string, string]> = {
   NovaHome: ['Accueil', 'Home'], MediaDeck: ['Vidéos et directs', 'Videos & live'], GameDeck: ['Catalogue', 'Catalog'],
   // « Consoles », as the main menu and the dock call ROMDeck's place
-  ROMDeck: ['Consoles', 'Consoles'], DeckLink: ['Salons', 'Rooms'], SplitDeck: ['Jeu à deux', 'Play together'],
+  ROMDeck: ['Consoles', 'Consoles'], DeckLink: ['Salons', 'Rooms'], SplitDeck: ['Jeu à plusieurs', 'Play together'],
   'Decky Toolkit': ['Outils', 'Tools'], 'Free Loader': ['Jeux gratuits', 'Free games'],
 };
 /** What a note is about, whoever sent it: an update, the saves, the storage, achievements, friends — '' when it says none

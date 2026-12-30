@@ -89,6 +89,7 @@ def clean_entry(raw, now=None):
     if raw.get('only') is True:
         entry['only'] = True                  # never shown on screen: written in the history alone
     offer = _text(raw.get('offer'), TEXT_MAX['offer'])
+    entry.update(present_place(entry))                # a place that changed its name since
     others = third_party_words(entry)                 # another plugin's own toast, in the console's words
     if others:
         entry.update(others)
@@ -480,14 +481,24 @@ def loader_since(run=None):
 # The same rules as src/notices.ts (offerWords, declinedGame), for the lines already in the history.
 
 PLACES = {'NovaHome': ('Accueil', 'Home'), 'MediaDeck': ('Vidéos et directs', 'Videos & live'), 'GameDeck': ('Catalogue', 'Catalog'),
-          'ROMDeck': ('Consoles', 'Consoles'), 'DeckLink': ('Salons', 'Rooms'), 'SplitDeck': ('Jeu à deux', 'Play together'),
+          'ROMDeck': ('Consoles', 'Consoles'), 'DeckLink': ('Salons', 'Rooms'), 'SplitDeck': ('Jeu à plusieurs', 'Play together'),
           'Decky Toolkit': ('Outils', 'Tools'), 'Free Loader': ('Jeux gratuits', 'Free games')}
+# A place's former name at the head of a line kept before (« Jeu à deux : nouvelle version disponible »), by its sender.
+_FORMER_PLACES = {'SplitDeck': (_re.compile(r'^(offer:)?Jeu à deux(?=\s*:|$)'), r'\g<1>Jeu à plusieurs')}
 _NO_NAME = _re.compile(r'^(?:la\s+)?(?:nouvelle\s+)?(?:mise\s+à\s+jour|version|update|new\s+version|the\s+update)$', _re.I)
 _UPDATE_LEAD = _re.compile(r'^(?:la\s+mise\s+à\s+jour|the\s+update|update|mise\s+à\s+jour)\s+', _re.I)
 _GAME_UPDATE = _re.compile(r'^(?:mise à jour disponible|update available)$', _re.I)
 # A path into the sender's own settings (« Paramètres › À propos »): it reads as a rubric of the console's hub, which has
 # none of that name; A on the line opens the sender's page instead.
 ABOUT_PATH = _re.compile(r'(?:paramètres|réglages|settings)\s*[›>]\s*(?:à\s+propos|about)\b', _re.I)
+
+
+def present_place(entry):
+    """The title and the key of a line kept under its place's former name, with the present one; {} for any other line."""
+    former = _FORMER_PLACES.get(entry.get('source'))
+    if not former:
+        return {}
+    return {field: former[0].sub(former[1], entry[field]) for field in ('title', 'key') if entry.get(field)}
 
 
 def offer_words(entry):

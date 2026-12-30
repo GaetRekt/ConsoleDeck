@@ -105,7 +105,7 @@ export function openNotifications() {
 }
 
 /** The page of the plugin a notification came from (one sent through the console's queue keeps no action of its own). */
-// the pages of the console's other places (Salons, Consoles, Jeu à deux): a line of theirs opens them
+// the pages of the console's other places (Salons, Consoles, Jeu à plusieurs): a line of theirs opens them
 const SOURCE_ROUTES: Record<string, string> = { MediaDeck: '/mediadeck', NovaHome: '/novahome/friends', GameDeck: '/gamedeck',
   DeckLink: '/decklink', ROMDeck: '/romdeck', SplitDeck: '/splitdeck' };
 export const sourceRoute = (source?: string) => (source ? SOURCE_ROUTES[source] : undefined);

@@ -17,7 +17,7 @@ const LABELS: Record<string, [string, string]> = {
   Mixer: ['Volume par application', 'Volume per application'],
   // the console's plugins and the known tools by their place or their nature, never their name
   NovaHome: ['Accueil', 'Home'], GameDeck: ['Catalogue', 'Catalog'], MediaDeck: ['Vidéos et directs', 'Videos & live'],
-  ROMDeck: ['Consoles', 'Consoles'], DeckLink: ['Salons', 'Rooms'], SplitDeck: ['Jeu à deux', 'Play together'],
+  ROMDeck: ['Consoles', 'Consoles'], DeckLink: ['Salons', 'Rooms'], SplitDeck: ['Jeu à plusieurs', 'Play together'],
   SkullKey: ['Boutiques', 'Stores'], 'KytyPS5-Native': ['Jeux natifs', 'Native games'], 'Free Loader': ['Jeux gratuits', 'Free games'],
   'Audio Loader': ['Sons de l’interface', 'Interface sounds'], 'CSS Loader': ['Thèmes', 'Themes'], 'Decky Sound Toasts': ['Sons des notifications', 'Notification sounds'],
   TabMaster: ['Onglets de la bibliothèque', 'Library tabs'], DeckyHub: ['Magasin de plugins', 'Plugin store'], 'Decky Toolkit': ['Outils', 'Tools'],

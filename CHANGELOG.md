@@ -5,6 +5,10 @@
 Les changements visibles de chaque version de ConsoleDeck. Les versions publiées et leurs archives sont sur la page
 [Versions](https://github.com/GaetRekt/ConsoleDeck/releases).
 
+## 0.43.1
+
+- **Jeu à plusieurs** : c’est le nouveau nom de « Jeu à deux », car SplitDeck réunit de deux à quatre joueurs. Les notifications, leur historique et les raccourcis le disent ainsi ; les lignes déjà enregistrées prennent le nouveau nom et gardent leur date.
+
 ## 0.43.0
 
 - **Journal des mises à jour** : il dit vrai. Une mise à jour de plus de 30 secondes était notée comme refusée, et la page affirmait que la console n’en avait encore fait aucune. Elle dit maintenant si la dernière a réussi, si une autre est en cours ou si la dernière n’a pas pu démarrer. Le redémarrage que demande une longue mise à jour n’est plus oublié. Un passage noté à tort est relu et corrigé une fois, au démarrage.

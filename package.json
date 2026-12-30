@@ -1,6 +1,6 @@
 {
   "name": "consoledeck",
-  "version": "0.43.0",
+  "version": "0.43.1",
   "description": "Settings and upkeep for a Steam console with a controller: updates at rest, rest mode, notifications, storage.",
   "type": "module",
   "scripts": {

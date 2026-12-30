@@ -5,6 +5,10 @@
 The visible changes of each ConsoleDeck version. Published versions and their archives are on the
 [Releases](https://github.com/GaetRekt/ConsoleDeck/releases) page.
 
+## 0.43.1
+
+- **Play together**: in French, its name is now “Jeu à plusieurs” instead of “Jeu à deux”, because SplitDeck brings together two to four players. Notifications, their history and the shortcuts use it; the lines already recorded take the new name and keep their date. Nothing changes in English.
+
 ## 0.43.0
 
 - **Update log**: it now tells the truth. An update longer than 30 seconds was recorded as refused, and the page claimed the console had never made one. It now says whether the last one went well, whether one is running, or whether the last one couldn’t start. The restart a long update needs is no longer forgotten. A pass recorded wrongly is read again and corrected once, at the start.
