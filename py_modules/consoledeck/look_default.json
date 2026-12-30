@@ -1,0 +1,14 @@
+{
+ "ink": "#0d0c0a",
+ "raised": "#1b1917",
+ "key": "#242220",
+ "key2": "#2d2b29",
+ "line": "rgba(238,235,228,0.1)",
+ "text": "#eeebe4",
+ "dim": "#b4b1aa",
+ "mute": "#898782",
+ "accent": "#eeebe4",
+ "onAccent": "#0d0c0a",
+ "warn": "#efd369",
+ "clock": "#464440"
+}

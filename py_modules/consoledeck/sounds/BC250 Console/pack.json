@@ -1,0 +1,45 @@
+{
+  "name": "BC250 Console",
+  "author": "Maritime2890",
+  "description": "Les sons maison de la console BC250, graves et feutrés : un doigt sur du bois, sur les deux notes de sa vidéo de démarrage (mi et si). Licence MIT.",
+  "version": "v2.0",
+  "manifest_version": 2,
+  "music": false,
+  "id": "bc250-console-sounds-6d1f0c2e",
+  "mappings": {
+    "ui_steam_message_old_smooth.m4a": [
+      "console_message.wav"
+    ],
+    "steam_chatroom_notification.m4a": [
+      "console_message.wav"
+    ],
+    "steam_at_mention.m4a": [
+      "console_message.wav"
+    ],
+    "ui_steam_smoother_friend_online.m4a": [
+      "console_silence.wav"
+    ],
+    "ui_steam_smoother_friend_join.m4a": [
+      "console_silence.wav"
+    ],
+    "deck_ui_misc_01.wav": [
+      "deck_ui_default_activation.wav"
+    ]
+  },
+  "ignore": [
+    "camera1.wav",
+    "recording_start.wav",
+    "recording_stop.wav",
+    "recording_highlight.wav",
+    "timer_expired_alarm.wav",
+    "desktop_toast_default.wav",
+    "desktop_toast_short.wav",
+    "steam_os_startup.wav",
+    "silence.wav",
+    "pop_sound.wav",
+    "bumper_end.wav",
+    "confirmation_positive.wav",
+    "confirmation_negative.wav",
+    "deck_ui_tile_scroll.wav"
+  ]
+}

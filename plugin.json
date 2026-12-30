@@ -1,0 +1,12 @@
+{
+  "name": "ConsoleDeck",
+  "author": "ConsoleDeck contributors",
+  "flags": ["root"],
+  "api_version": 2,
+  "publish": {
+    "tags": ["settings", "updates", "console", "notifications", "gaming-mode", "cachyos"],
+    "description": "Paramètres et entretien d'une console Steam à la manette : mises à jour au repos, mode repos, notifications, stockage. · Settings and upkeep for a Steam console with a controller: updates at rest, rest mode, notifications, storage."
+  },
+  "version": "0.43.0",
+  "main": "dist/index.js"
+}
